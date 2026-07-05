@@ -3,7 +3,7 @@
 <!--  Replace YOUR_USERNAME below  -->
 <!-- ============================= -->
 
-# 👋 Hi there, I'm <!-- Mustafa Akbari -->
+# 👋 Hi there, I'm <akbarimustafa656-glitch>
 
 💻 Machine Learning & Full Stack Developer  
 🚀 Passionate about AI, Mobile Apps & Backend Systems  
@@ -16,7 +16,7 @@
 - 🔭 Currently working on Machine Learning & React Native apps  
 - 🌱 Always learning AI, Deep Learning, and Cloud technologies  
 - ⚙️ Interested in scalable backend systems and mobile development  
-- 📫 Contact: your-email@example.com  
+- 📫 Contact: akbarimustafa656@gmail.com  
 
 ---
 
