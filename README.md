@@ -3,7 +3,7 @@
 <!--  Replace YOUR_USERNAME below  -->
 <!-- ============================= -->
 
-# 👋 Hi there, I'm <!-- akbarimustafa656-glitch -->
+# 👋 Hi there, I'm <!-- Mustafa Akbari -->
 
 💻 Machine Learning & Full Stack Developer  
 🚀 Passionate about AI, Mobile Apps & Backend Systems  
