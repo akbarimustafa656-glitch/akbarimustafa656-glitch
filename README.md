@@ -1,16 +1,77 @@
-## Hi there 👋
+<!-- ============================= -->
+<!--  GitHub Profile README       -->
+<!--  Replace YOUR_USERNAME below  -->
+<!-- ============================= -->
 
-<!--
-**akbarimustafa656-glitch/akbarimustafa656-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi there, I'm <!-- akbarimustafa656-glitch -->
 
-Here are some ideas to get you started:
+💻 Machine Learning & Full Stack Developer  
+🚀 Passionate about AI, Mobile Apps & Backend Systems  
+📊 I love turning data into intelligent solutions  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 About Me
+
+- 🔭 Currently working on Machine Learning & React Native apps  
+- 🌱 Always learning AI, Deep Learning, and Cloud technologies  
+- ⚙️ Interested in scalable backend systems and mobile development  
+- 📫 Contact: your-email@example.com  
+
+---
+
+## 💻 Tech Stack
+
+### 🤖 Machine Learning & Data Science
+![ML](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=ai&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+---
+
+### 🌐 Web & App Development
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+---
+
+### 🗄️ Databases & Languages
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<!-- Replace YOUR_USERNAME -->
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=akbarimustafa656-glitch&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akbarimustafa656-glitch&layout=compact&theme=tokyonight)
+
+---
+
+## 🔥 GitHub Streak
+
+![Streak](https://streak-stats.demolab.com?user=akbarimustafa656-glitch&theme=tokyonight)
+
+---
+
+## 🚀 Featured Skills Visualization
+
+![Skills](https://skillicons.dev/icons?i=python,cpp,javascript,nodejs,react,reactnative,mysql,pandas,numpy,sklearn,jupyter)
+
+---
+
+## 📌 Quote
+
+> "Code is not just code, it's a way of thinking."
+
+---
+
+<!-- End of README -->
